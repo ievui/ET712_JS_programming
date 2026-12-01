@@ -11,7 +11,7 @@ const products = [
     {id:3, name:"Orange", price:3, was: 5.0, image: orange}
 ]
 
-const Productlist = ()=>{
+const Productlist = ({ addToCart })=>{
     return(
         <>
             <h2 className='producttitle'>Products</h2>
@@ -25,7 +25,7 @@ const Productlist = ()=>{
                                 <s>${product.was}/lb</s>
                                 <span>${product.price}</span> / lb
                             </p>
-                            <button className='btn_addcard'>Add to cart</button>
+                            <button className='btn_addcard' onClick={() => addToCart(product)}>Add to cart</button>
                         </div>
                         )
                     })
