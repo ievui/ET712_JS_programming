@@ -4,17 +4,16 @@
    ========================= */
 
 :root {
-  --primary: #D96C8A;
+  --primary: #f3799b;
   --primary-dark: #BD526F;
-  --primary-light: #FCEEF2;
+  --primary-light: #fff9fa;
 
   --background: #FFF9FA;
   --surface: #FFFFFF;
 
-  --text: #382B30;
-  --text-muted: #88777E;
+  --text: #382b30;
 
-  --border: #F1DDE3;
+  --border: #382b30;
 
   --font-main: 'Poppins', sans-serif;
 
